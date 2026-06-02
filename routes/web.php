@@ -9,3 +9,4 @@ Route::get('/', function () {
 
 // Membuat route GET pada path /listbuku yang memanggil method 'show'[cite: 1]
 Route::get('/listbuku', [ListBukuController::class, 'show']);
+Route::post('/listbuku', [ListBukuController::class, 'simpan'])->name('buku.simpan');

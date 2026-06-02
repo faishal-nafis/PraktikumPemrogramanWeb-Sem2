@@ -8,7 +8,9 @@ use Illuminate\Database\Eloquent\Model;
 class Buku extends Model
 {
     use HasFactory;
-
-    // Baris ini wajib ditambahkan agar model tahu tabel mana yang diakses
+    
     protected $table = 'tblbuku';
+    
+    // Menonaktifkan timestamps agar tidak error saat simpan data
+    public $timestamps = false; 
 }
